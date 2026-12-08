@@ -1,4 +1,3 @@
-import React from "react";
 import logo from "./icons/takman_technologies_logo.svg";
 import Footer from "./components/footer/Footer";
 import "./App.css";
