@@ -1,4 +1,3 @@
-import React from "react";
 import github from "../../icons/github-logo.svg";
 import linkedin from "../../icons/linkedin.svg";
 import email from "../../icons/email.svg";
