@@ -17,3 +17,11 @@
     margin: 16px 0;
   }
 }
+
+.IconGrid-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
